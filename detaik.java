@@ -1,10 +1,10 @@
 
 import java.util.Scanner;
 
-class Student{
+class StudentDetails{
     String name;
     int rollno;
-    Student(String name,int rollno){
+    StudentDetails(String name,int rollno){
         this.name= name;
         this.rollno = rollno;
     }
@@ -19,7 +19,7 @@ public class detaik {
         Scanner sc = new Scanner(System.in);
         String name = sc.next();
         int rollno = sc.nextInt();
-        Student s = new Student(name, rollno);
+        StudentDetails s = new StudentDetails(name, rollno);
         s.name = name;
         s.rollno = rollno;
         s.display();
